@@ -1,0 +1,11 @@
+{
+  "wallets": [
+    {
+      "id": "w1",
+      "address": "5YourPublicSS58AddressGoesHere",
+      "keystore": "w1/keystore.json",
+      "password_file": "w1/password.txt",
+      "reserve": 0.1
+    }
+  ]
+}

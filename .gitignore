@@ -1,0 +1,32 @@
+# --- secrets: NEVER commit ---
+secrets/
+*keystore*
+*password*
+seed*
+*.seed
+*mnemonic*
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+wallets.json
+details*
+export/
+# --- runtime ---
+state/
+logs/
+*.log
+*.lock
+.daily.lock
+.scheduler.lock
+*.bak
+*.tmp
+__pycache__/
+*.pyc
+# --- deps / tooling ---
+node_modules/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
